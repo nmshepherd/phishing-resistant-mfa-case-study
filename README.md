@@ -1,6 +1,6 @@
 # Retiring SMS, voice and software OATH MFA, three months early
 
-> Case study: an identity project I delivered at work, what I did and what I'd do differently.
+> Case study of a project I delivered at work: moving 500 staff off weak MFA ahead of a Microsoft deadline, with no one left without a working method.
 
 ## TL;DR
 
